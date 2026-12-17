@@ -17,38 +17,14 @@ AI/ML Engineer at **Wubble**, working on agentic systems for audio and music. I 
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
-### 💻 Open Source & Public Projects
+### 💻 Repos
 
-* **[Pocket Producer](https://github.com/theBlackfish01/PocketProducer):** A conversational music producer that creates editable Audiotool arrangements from natural-language direction, with precise revisions and saved versions. **Ideation category winner at [Audiotool's Let's Build 2026](https://www.audiotool.com/LetsBuild/).** [Website](https://pocketapi-production.up.railway.app/).
-* **[Apertus Lightpath](https://github.com/theBlackfish01/ApertusNetworkGym):** Plain-language routing policies for optical networks, built for Hack Apertus 2026. Combines a fine-tuned Apertus model with a rule engine, clarification and a guarded fallback. [Demo](https://youtu.be/8zNhOLt4x6s) · [Report](https://github.com/theBlackfish01/ApertusNetworkGym/blob/main/track_2b/technical_report.md).
-* **[Roomscript](https://github.com/theBlackfish01/roomscript):** A murder mystery played in your own room on Snap Spectacles, built for the *Learn AR with SPECS* hackathon. AI-voiced suspects answer your questions, while a deterministic rules engine owns every fact, lie and verdict, so each case stays fair and solvable. [Demo](https://youtu.be/Lyoo6iMqbLQ).
-* **[FiberWatchCLI](https://github.com/theBlackfish01/FiberWatchCLI):** A CLI interface for optical fiber fault detection, diagnosis, and localization using OTDR and Phi-OTDR datasets. This ties directly into my ongoing research co-authoring papers on ML in optical networks.
-* **[LifeScout](https://github.com/theBlackfish01/LifeScout):** An AI-powered personal executive assistant built on LangGraph, FastAPI, and Next.js, featuring a two-level supervisor architecture.
-* **[CropStats](https://github.com/theBlackfish01/CropStats), [CropStats-v2](https://github.com/theBlackfish01/CropStats-v2) & [SatStats](https://github.com/theBlackfish01/SatStats):** Satellite time-series experiments for crop classification and yield prediction, alongside regional GDP analysis using land-cover data.
+- **[Apertus Lightpath](https://github.com/theBlackfish01/ApertusNetworkGym)** — An LLM-based framework for interpreting and enforcing optical network policies, originally built for Hack Apertus 2026. I've since extended this work into **Readback**, exploring how network controllers can safely operate under ambiguous instructions while awaiting clarification. [Demo](https://youtu.be/8zNhOLt4x6s) · [Report](https://github.com/theBlackfish01/ApertusNetworkGym/blob/main/track_2b/technical_report.md)
+- **[Pocket Producer](https://github.com/theBlackfish01/PocketProducer)** — A conversational music producer that creates and edits Audiotool arrangements through natural language. **Ideation category winner at [Audiotool's Let's Build 2026](https://www.audiotool.com/LetsBuild/).** [Website](https://pocketapi-production.up.railway.app/)
+- **[Fortis Aegis](https://github.com/theBlackfish01/Fortis-Aegis)** — A financial forecasting system using Temporal Fusion Transformers (TFT) to predict stock prices from historical market data and news sentiment.
+- **[Roomscript](https://github.com/theBlackfish01/roomscript)** — An interactive murder mystery built for Snap Spectacles, featuring AI-voiced suspects, spatial clues and a deterministic game engine. [Demo](https://youtu.be/Lyoo6iMqbLQ)
+- **[FiberWatchCLI](https://github.com/theBlackfish01/FiberWatchCLI)** — A command-line tool for optical fiber fault detection, diagnosis and localization using OTDR and Phi-OTDR datasets.
+- **[LifeScout](https://github.com/theBlackfish01/LifeScout)** — An AI-powered personal executive assistant built on LangGraph, FastAPI and Next.js, featuring a two-level supervisor architecture.
+- **[CropStats](https://github.com/theBlackfish01/CropStats), [CropStats-v2](https://github.com/theBlackfish01/CropStats-v2) & [SatStats](https://github.com/theBlackfish01/SatStats)** — Satellite time-series experiments for crop classification and yield prediction, alongside regional GDP analysis using land-cover data.
 
-My optical-network research includes three co-authored papers accepted at **ECOC 2026**, **ICMLCN 2026**, and **ICTON 2026**.
-
-### 🔒 Private Projects
-
-* **OFR DeepSense:** The codebase supporting my co-authored research paper on detecting and classifying fiber perturbations. Uses a two-stage TCN deep learning framework.
-* **Aegis:** An AI portfolio advisory application utilizing Temporal Fusion Transformers (TFT) for financial forecasting.
-* **Fortis VMS:** A high-performance desktop application for validating complex multi-table CSV files, built with a Tauri (Rust) backend and a React frontend.
-
-<!--
-
-### ⚡ Beyond the Code
-When I'm away from the keyboard, I'm usually strength training, taking notes the old-fashioned way with pen and paper, or diving into games like Sekiro, Elden Ring, Nier: Automata, Nine Sols, and Silksong.
-
-**theBlackfish01/theBlackfish01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My optical-network research includes four co-authored papers accepted at **ECOC 2026**, **ICMLCN 2026**, **ICTON 2026**, and **OFC 2027**.
